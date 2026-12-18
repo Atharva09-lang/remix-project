@@ -38,7 +38,7 @@ export function PromptDefault(props: PromptDefaultProps) {
         aria-label={stopsHarness ? 'Stop the audit' : 'Stop'}
         onClick={() => (stopsHarness ? props.handleStopHarness?.() : props.handleCancel())}
       >
-        <i className="fas fa-stop"></i>
+        <span className="ai-stop-icon" aria-hidden="true"></span>
       </button>
     )
   }

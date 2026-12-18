@@ -393,6 +393,15 @@
   color: #fff;
 }
 
+/* Drawn in CSS, not a font glyph, so flexbox centres the square itself */
+.ai-stop-icon {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
 .ai-signin-btn {
   width: auto;
   padding: 0 10px;
